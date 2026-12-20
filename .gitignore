@@ -5,3 +5,4 @@ App/Resources/Vendor/
 build/
 __pycache__/
 *.py[cod]
+AGENTS.local.md
